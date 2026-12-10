@@ -16,4 +16,11 @@ jobs:
           role: "Research engineer at Microsoft, working on *AI in VS Code*."
           before: "Before that, ML research at CERN and ETH Zürich."
           website: branca.si
+          links: |
+            Repositories | https://github.com/federicobrancasi?tab=repositories
+            LinkedIn | https://www.linkedin.com/in/federicobrancasi/
+            X | https://x.com/brancasi
+            Email | mailto:federicobrancasi@gmail.com
+            branca.si | https://branca.si
+          worker: https://nameplate.branca.si
           designs: all
