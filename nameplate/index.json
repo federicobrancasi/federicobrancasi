@@ -37,11 +37,11 @@
       "dark": "bait-ball/dark.svg",
       "light": "bait-ball/light.svg",
       "width": 846,
-      "height": 503,
+      "height": 492,
       "fluid": false,
       "bytes": {
-        "dark": 2689711,
-        "light": 2679598
+        "dark": 2689787,
+        "light": 2679674
       },
       "links": [
         {
@@ -142,11 +142,11 @@
       "dark": "chrome/dark.svg",
       "light": "chrome/light.svg",
       "width": 846,
-      "height": 507.6,
+      "height": 460.82,
       "fluid": false,
       "bytes": {
-        "dark": 2959913,
-        "light": 2960555
+        "dark": 2968092,
+        "light": 2968936
       },
       "links": [
         {
@@ -212,11 +212,11 @@
       "dark": "epicycles/dark.svg",
       "light": "epicycles/light.svg",
       "width": 846,
-      "height": 583,
+      "height": 503,
       "fluid": false,
       "bytes": {
-        "dark": 319381,
-        "light": 319381
+        "dark": 319472,
+        "light": 319472
       },
       "links": [
         {
@@ -247,11 +247,11 @@
       "dark": "event-horizon/dark.svg",
       "light": "event-horizon/light.svg",
       "width": null,
-      "height": 497,
+      "height": 466,
       "fluid": true,
       "bytes": {
-        "dark": 2701924,
-        "light": 2675731
+        "dark": 2701936,
+        "light": 2676043
       },
       "links": [
         {
@@ -282,11 +282,11 @@
       "dark": "extruded/dark.svg",
       "light": "extruded/light.svg",
       "width": 860,
-      "height": 500,
+      "height": 459,
       "fluid": false,
       "bytes": {
-        "dark": 154880,
-        "light": 142474
+        "dark": 155900,
+        "light": 144462
       },
       "links": [
         {
@@ -317,11 +317,11 @@
       "dark": "glyphs/dark.svg",
       "light": "glyphs/light.svg",
       "width": 1692,
-      "height": 1089,
+      "height": 990,
       "fluid": false,
       "bytes": {
-        "dark": 2364447,
-        "light": 2371645
+        "dark": 2364440,
+        "light": 2371638
       },
       "links": [
         {
@@ -387,11 +387,11 @@
       "dark": "lattice/dark.svg",
       "light": "lattice/light.svg",
       "width": 846,
-      "height": 571,
+      "height": 410,
       "fluid": false,
       "bytes": {
-        "dark": 306333,
-        "light": 306335
+        "dark": 261637,
+        "light": 261639
       },
       "links": [
         {
@@ -422,11 +422,11 @@
       "dark": "liquid-light/dark.svg",
       "light": "liquid-light/light.svg",
       "width": 846,
-      "height": 423,
+      "height": 323,
       "fluid": false,
       "bytes": {
-        "dark": 2788843,
-        "light": 2571965
+        "dark": 2789297,
+        "light": 2572419
       },
       "links": [
         {
@@ -457,11 +457,11 @@
       "dark": "murmuration/dark.svg",
       "light": "murmuration/light.svg",
       "width": 846,
-      "height": 493,
+      "height": 465,
       "fluid": false,
       "bytes": {
-        "dark": 2664937,
-        "light": 2690571
+        "dark": 2664950,
+        "light": 2690678
       },
       "links": [
         {
@@ -492,11 +492,11 @@
       "dark": "one-thread/dark.svg",
       "light": "one-thread/light.svg",
       "width": 846,
-      "height": 571,
+      "height": 412,
       "fluid": false,
       "bytes": {
-        "dark": 340668,
-        "light": 340667
+        "dark": 288462,
+        "light": 288461
       },
       "links": [
         {
@@ -527,11 +527,11 @@
       "dark": "plotter/dark.svg",
       "light": "plotter/light.svg",
       "width": 860,
-      "height": 500,
+      "height": 462,
       "fluid": false,
       "bytes": {
-        "dark": 255047,
-        "light": 211324
+        "dark": 251584,
+        "light": 210393
       },
       "links": [
         {
@@ -562,11 +562,11 @@
       "dark": "powers-of-ten/dark.svg",
       "light": "powers-of-ten/light.svg",
       "width": 846,
-      "height": 583,
+      "height": 491,
       "fluid": false,
       "bytes": {
-        "dark": 741080,
-        "light": 741081
+        "dark": 733884,
+        "light": 733885
       },
       "links": [
         {
@@ -597,11 +597,11 @@
       "dark": "receipt/dark.svg",
       "light": "receipt/light.svg",
       "width": 846,
-      "height": 766,
+      "height": 455,
       "fluid": false,
       "bytes": {
-        "dark": 46496,
-        "light": 45795
+        "dark": 46642,
+        "light": 45877
       },
       "links": [
         {
@@ -632,11 +632,11 @@
       "dark": "riso/dark.svg",
       "light": "riso/light.svg",
       "width": 860,
-      "height": 496,
+      "height": 478,
       "fluid": false,
       "bytes": {
-        "dark": 182734,
-        "light": 183395
+        "dark": 182736,
+        "light": 183397
       },
       "links": [
         {
@@ -667,11 +667,11 @@
       "dark": "skyline/dark.svg",
       "light": "skyline/light.svg",
       "width": 850,
-      "height": 580,
+      "height": 495,
       "fluid": false,
       "bytes": {
-        "dark": 1502469,
-        "light": 2694032
+        "dark": 1502551,
+        "light": 2694050
       },
       "links": [
         {
@@ -702,11 +702,11 @@
       "dark": "typing/dark.svg",
       "light": "typing/light.svg",
       "width": null,
-      "height": 604,
+      "height": 490,
       "fluid": true,
       "bytes": {
-        "dark": 84918,
-        "light": 84919
+        "dark": 84971,
+        "light": 84972
       },
       "links": [
         {
@@ -737,11 +737,11 @@
       "dark": "wind-tunnel/dark.svg",
       "light": "wind-tunnel/light.svg",
       "width": 846,
-      "height": 451,
+      "height": 426,
       "fluid": false,
       "bytes": {
-        "dark": 2893677,
-        "light": 2881481
+        "dark": 2893662,
+        "light": 2881466
       },
       "links": [
         {
