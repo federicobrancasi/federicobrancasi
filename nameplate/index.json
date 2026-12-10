@@ -1,0 +1,279 @@
+{
+  "generator": "nameplate",
+  "name": "Federico Brancasi",
+  "banners": [
+    {
+      "design": "bait-ball",
+      "title": "Bait Ball",
+      "dark": "bait-ball/dark.svg",
+      "light": "bait-ball/light.svg",
+      "width": 846,
+      "height": 503,
+      "fluid": false,
+      "bytes": {
+        "dark": 2689711,
+        "light": 2679598
+      }
+    },
+    {
+      "design": "border-beam-afterglow",
+      "title": "Border Beam · Afterglow",
+      "dark": "border-beam-afterglow/dark.svg",
+      "light": "border-beam-afterglow/light.svg",
+      "width": 880,
+      "height": 440,
+      "fluid": false,
+      "bytes": {
+        "dark": 113640,
+        "light": 113578
+      }
+    },
+    {
+      "design": "border-beam-converge",
+      "title": "Border Beam · Converge",
+      "dark": "border-beam-converge/dark.svg",
+      "light": "border-beam-converge/light.svg",
+      "width": 880,
+      "height": 440,
+      "fluid": false,
+      "bytes": {
+        "dark": 103853,
+        "light": 103855
+      }
+    },
+    {
+      "design": "chrome",
+      "title": "Chrome",
+      "dark": "chrome/dark.svg",
+      "light": "chrome/light.svg",
+      "width": 846,
+      "height": 507.6,
+      "fluid": false,
+      "bytes": {
+        "dark": 2960889,
+        "light": 2963139
+      }
+    },
+    {
+      "design": "compass",
+      "title": "Sheet 1 of 1 · Compass",
+      "dark": "compass/dark.svg",
+      "light": "compass/light.svg",
+      "width": 860,
+      "height": 372,
+      "fluid": false,
+      "bytes": {
+        "dark": 284287,
+        "light": 258179
+      }
+    },
+    {
+      "design": "epicycles",
+      "title": "Epicycles",
+      "dark": "epicycles/dark.svg",
+      "light": "epicycles/light.svg",
+      "width": 846,
+      "height": 583,
+      "fluid": false,
+      "bytes": {
+        "dark": 319381,
+        "light": 319381
+      }
+    },
+    {
+      "design": "event-horizon",
+      "title": "Event Horizon",
+      "dark": "event-horizon/dark.svg",
+      "light": "event-horizon/light.svg",
+      "width": null,
+      "height": 497,
+      "fluid": true,
+      "bytes": {
+        "dark": 2701924,
+        "light": 2675731
+      }
+    },
+    {
+      "design": "extruded",
+      "title": "Sheet 1 of 1 · Extruded",
+      "dark": "extruded/dark.svg",
+      "light": "extruded/light.svg",
+      "width": 860,
+      "height": 500,
+      "fluid": false,
+      "bytes": {
+        "dark": 154880,
+        "light": 142474
+      }
+    },
+    {
+      "design": "glyphs",
+      "title": "Glyphs",
+      "dark": "glyphs/dark.svg",
+      "light": "glyphs/light.svg",
+      "width": 1692,
+      "height": 1089,
+      "fluid": false,
+      "bytes": {
+        "dark": 2364447,
+        "light": 2371645
+      }
+    },
+    {
+      "design": "ink-bloom",
+      "title": "Ink Bloom",
+      "dark": "ink-bloom/dark.svg",
+      "light": "ink-bloom/light.svg",
+      "width": null,
+      "height": 380,
+      "fluid": true,
+      "bytes": {
+        "dark": 2708153,
+        "light": 2753061
+      }
+    },
+    {
+      "design": "lattice",
+      "title": "One Thread · Lattice",
+      "dark": "lattice/dark.svg",
+      "light": "lattice/light.svg",
+      "width": 846,
+      "height": 571,
+      "fluid": false,
+      "bytes": {
+        "dark": 306333,
+        "light": 306335
+      }
+    },
+    {
+      "design": "liquid-light",
+      "title": "Liquid Light",
+      "dark": "liquid-light/dark.svg",
+      "light": "liquid-light/light.svg",
+      "width": 846,
+      "height": 423,
+      "fluid": false,
+      "bytes": {
+        "dark": 2788843,
+        "light": 2571965
+      }
+    },
+    {
+      "design": "murmuration",
+      "title": "Murmuration",
+      "dark": "murmuration/dark.svg",
+      "light": "murmuration/light.svg",
+      "width": 846,
+      "height": 493,
+      "fluid": false,
+      "bytes": {
+        "dark": 2664937,
+        "light": 2690571
+      }
+    },
+    {
+      "design": "one-thread",
+      "title": "One Thread",
+      "dark": "one-thread/dark.svg",
+      "light": "one-thread/light.svg",
+      "width": 846,
+      "height": 571,
+      "fluid": false,
+      "bytes": {
+        "dark": 340668,
+        "light": 340667
+      }
+    },
+    {
+      "design": "plotter",
+      "title": "Sheet 1 of 1 · Plotter",
+      "dark": "plotter/dark.svg",
+      "light": "plotter/light.svg",
+      "width": 860,
+      "height": 500,
+      "fluid": false,
+      "bytes": {
+        "dark": 255047,
+        "light": 211324
+      }
+    },
+    {
+      "design": "powers-of-ten",
+      "title": "Powers of Ten",
+      "dark": "powers-of-ten/dark.svg",
+      "light": "powers-of-ten/light.svg",
+      "width": 846,
+      "height": 583,
+      "fluid": false,
+      "bytes": {
+        "dark": 741080,
+        "light": 741081
+      }
+    },
+    {
+      "design": "receipt",
+      "title": "Customer Copy",
+      "dark": "receipt/dark.svg",
+      "light": "receipt/light.svg",
+      "width": 846,
+      "height": 766,
+      "fluid": false,
+      "bytes": {
+        "dark": 46496,
+        "light": 45795
+      }
+    },
+    {
+      "design": "riso",
+      "title": "Riso Zine",
+      "dark": "riso/dark.svg",
+      "light": "riso/light.svg",
+      "width": 860,
+      "height": 496,
+      "fluid": false,
+      "bytes": {
+        "dark": 182734,
+        "light": 183395
+      }
+    },
+    {
+      "design": "skyline",
+      "title": "Skyline",
+      "dark": "skyline/dark.svg",
+      "light": "skyline/light.svg",
+      "width": 850,
+      "height": 580,
+      "fluid": false,
+      "bytes": {
+        "dark": 1510706,
+        "light": 2849202
+      }
+    },
+    {
+      "design": "typing",
+      "title": "Typing…",
+      "dark": "typing/dark.svg",
+      "light": "typing/light.svg",
+      "width": null,
+      "height": 604,
+      "fluid": true,
+      "bytes": {
+        "dark": 84918,
+        "light": 84919
+      }
+    },
+    {
+      "design": "wind-tunnel",
+      "title": "Wind Tunnel",
+      "dark": "wind-tunnel/dark.svg",
+      "light": "wind-tunnel/light.svg",
+      "width": 846,
+      "height": 451,
+      "fluid": false,
+      "bytes": {
+        "dark": 2893677,
+        "light": 2881481
+      }
+    }
+  ]
+}

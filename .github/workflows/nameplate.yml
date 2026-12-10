@@ -1,0 +1,19 @@
+name: nameplate
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"   # daily, so Skyline shows the latest contributions
+permissions:
+  contents: write
+jobs:
+  banners:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: federicobrancasi/nameplate@v1
+        with:
+          name: Federico Brancasi
+          role: "Research engineer at Microsoft, working on *AI in VS Code*."
+          before: "Before that, ML research at CERN and ETH Zürich."
+          website: branca.si
+          designs: all
