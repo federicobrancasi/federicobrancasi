@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "6635624ba9fa",
+  "version": "037cfb2adae2",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -671,8 +671,8 @@
       "height": 495,
       "fluid": false,
       "bytes": {
-        "dark": 1502551,
-        "light": 2694050
+        "dark": 1430402,
+        "light": 2665214
       },
       "links": [
         {
