@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "e7c00c2e82c4",
+  "version": "2bf3db8cc40e",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -484,6 +484,41 @@
         {
           "dark": "typing/links/4-dark.svg",
           "light": "typing/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "winding-ember",
+      "title": "Winding · Ember",
+      "dark": "winding-ember/dark.svg",
+      "light": "winding-ember/light.svg",
+      "width": 846,
+      "height": 451,
+      "fluid": false,
+      "bytes": {
+        "dark": 199441,
+        "light": 196910
+      },
+      "links": [
+        {
+          "dark": "winding-ember/links/0-dark.svg",
+          "light": "winding-ember/links/0-light.svg"
+        },
+        {
+          "dark": "winding-ember/links/1-dark.svg",
+          "light": "winding-ember/links/1-light.svg"
+        },
+        {
+          "dark": "winding-ember/links/2-dark.svg",
+          "light": "winding-ember/links/2-light.svg"
+        },
+        {
+          "dark": "winding-ember/links/3-dark.svg",
+          "light": "winding-ember/links/3-light.svg"
+        },
+        {
+          "dark": "winding-ember/links/4-dark.svg",
+          "light": "winding-ember/links/4-light.svg"
         }
       ]
     }
