@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "e1612c4bb24d",
+  "version": "9b471b97a943",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -103,6 +103,41 @@
       ]
     },
     {
+      "design": "osculate-mandelbrot",
+      "title": "Kissing Circles · Mandelbrot",
+      "dark": "osculate-mandelbrot/dark.svg",
+      "light": "osculate-mandelbrot/light.svg",
+      "width": 846,
+      "height": 412,
+      "fluid": false,
+      "bytes": {
+        "dark": 177696,
+        "light": 183680
+      },
+      "links": [
+        {
+          "dark": "osculate-mandelbrot/links/0-dark.svg",
+          "light": "osculate-mandelbrot/links/0-light.svg"
+        },
+        {
+          "dark": "osculate-mandelbrot/links/1-dark.svg",
+          "light": "osculate-mandelbrot/links/1-light.svg"
+        },
+        {
+          "dark": "osculate-mandelbrot/links/2-dark.svg",
+          "light": "osculate-mandelbrot/links/2-light.svg"
+        },
+        {
+          "dark": "osculate-mandelbrot/links/3-dark.svg",
+          "light": "osculate-mandelbrot/links/3-light.svg"
+        },
+        {
+          "dark": "osculate-mandelbrot/links/4-dark.svg",
+          "light": "osculate-mandelbrot/links/4-light.svg"
+        }
+      ]
+    },
+    {
       "design": "plotter",
       "title": "Sheet 1 of 1 · Plotter",
       "dark": "plotter/dark.svg",
@@ -181,8 +216,8 @@
       "height": 495,
       "fluid": false,
       "bytes": {
-        "dark": 755475,
-        "light": 762991
+        "dark": 751866,
+        "light": 767559
       },
       "links": [
         {
@@ -204,6 +239,76 @@
         {
           "dark": "skyline/links/4-dark.svg",
           "light": "skyline/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "solder-mask",
+      "title": "Solder Mask",
+      "dark": "solder-mask/dark.svg",
+      "light": "solder-mask/light.svg",
+      "width": 846,
+      "height": 462,
+      "fluid": false,
+      "bytes": {
+        "dark": 71777,
+        "light": 71777
+      },
+      "links": [
+        {
+          "dark": "solder-mask/links/0-dark.svg",
+          "light": "solder-mask/links/0-light.svg"
+        },
+        {
+          "dark": "solder-mask/links/1-dark.svg",
+          "light": "solder-mask/links/1-light.svg"
+        },
+        {
+          "dark": "solder-mask/links/2-dark.svg",
+          "light": "solder-mask/links/2-light.svg"
+        },
+        {
+          "dark": "solder-mask/links/3-dark.svg",
+          "light": "solder-mask/links/3-light.svg"
+        },
+        {
+          "dark": "solder-mask/links/4-dark.svg",
+          "light": "solder-mask/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "solder-mask-breadboard",
+      "title": "Solder Mask · Breadboard",
+      "dark": "solder-mask-breadboard/dark.svg",
+      "light": "solder-mask-breadboard/light.svg",
+      "width": 846,
+      "height": 400,
+      "fluid": false,
+      "bytes": {
+        "dark": 83113,
+        "light": 83127
+      },
+      "links": [
+        {
+          "dark": "solder-mask-breadboard/links/0-dark.svg",
+          "light": "solder-mask-breadboard/links/0-light.svg"
+        },
+        {
+          "dark": "solder-mask-breadboard/links/1-dark.svg",
+          "light": "solder-mask-breadboard/links/1-light.svg"
+        },
+        {
+          "dark": "solder-mask-breadboard/links/2-dark.svg",
+          "light": "solder-mask-breadboard/links/2-light.svg"
+        },
+        {
+          "dark": "solder-mask-breadboard/links/3-dark.svg",
+          "light": "solder-mask-breadboard/links/3-light.svg"
+        },
+        {
+          "dark": "solder-mask-breadboard/links/4-dark.svg",
+          "light": "solder-mask-breadboard/links/4-light.svg"
         }
       ]
     },
