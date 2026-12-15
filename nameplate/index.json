@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "9b471b97a943",
+  "version": "e7c00c2e82c4",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -32,6 +32,41 @@
     }
   ],
   "banners": [
+    {
+      "design": "asterism",
+      "title": "Asterism",
+      "dark": "asterism/dark.svg",
+      "light": "asterism/light.svg",
+      "width": 846,
+      "height": 373,
+      "fluid": false,
+      "bytes": {
+        "dark": 114487,
+        "light": 121277
+      },
+      "links": [
+        {
+          "dark": "asterism/links/0-dark.svg",
+          "light": "asterism/links/0-light.svg"
+        },
+        {
+          "dark": "asterism/links/1-dark.svg",
+          "light": "asterism/links/1-light.svg"
+        },
+        {
+          "dark": "asterism/links/2-dark.svg",
+          "light": "asterism/links/2-light.svg"
+        },
+        {
+          "dark": "asterism/links/3-dark.svg",
+          "light": "asterism/links/3-light.svg"
+        },
+        {
+          "dark": "asterism/links/4-dark.svg",
+          "light": "asterism/links/4-light.svg"
+        }
+      ]
+    },
     {
       "design": "compass",
       "title": "Sheet 1 of 1 · Compass",
@@ -99,6 +134,76 @@
         {
           "dark": "extruded/links/4-dark.svg",
           "light": "extruded/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "lissajous",
+      "title": "Lissajous",
+      "dark": "lissajous/dark.svg",
+      "light": "lissajous/light.svg",
+      "width": 846,
+      "height": 417,
+      "fluid": false,
+      "bytes": {
+        "dark": 136725,
+        "light": 136725
+      },
+      "links": [
+        {
+          "dark": "lissajous/links/0-dark.svg",
+          "light": "lissajous/links/0-light.svg"
+        },
+        {
+          "dark": "lissajous/links/1-dark.svg",
+          "light": "lissajous/links/1-light.svg"
+        },
+        {
+          "dark": "lissajous/links/2-dark.svg",
+          "light": "lissajous/links/2-light.svg"
+        },
+        {
+          "dark": "lissajous/links/3-dark.svg",
+          "light": "lissajous/links/3-light.svg"
+        },
+        {
+          "dark": "lissajous/links/4-dark.svg",
+          "light": "lissajous/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "modular",
+      "title": "Modular",
+      "dark": "modular/dark.svg",
+      "light": "modular/light.svg",
+      "width": 846,
+      "height": 458,
+      "fluid": false,
+      "bytes": {
+        "dark": 180502,
+        "light": 180506
+      },
+      "links": [
+        {
+          "dark": "modular/links/0-dark.svg",
+          "light": "modular/links/0-light.svg"
+        },
+        {
+          "dark": "modular/links/1-dark.svg",
+          "light": "modular/links/1-light.svg"
+        },
+        {
+          "dark": "modular/links/2-dark.svg",
+          "light": "modular/links/2-light.svg"
+        },
+        {
+          "dark": "modular/links/3-dark.svg",
+          "light": "modular/links/3-light.svg"
+        },
+        {
+          "dark": "modular/links/4-dark.svg",
+          "light": "modular/links/4-light.svg"
         }
       ]
     },
@@ -204,6 +309,41 @@
         {
           "dark": "riso/links/4-dark.svg",
           "light": "riso/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "sampler",
+      "title": "Sampler",
+      "dark": "sampler/dark.svg",
+      "light": "sampler/light.svg",
+      "width": 846,
+      "height": 386.93,
+      "fluid": false,
+      "bytes": {
+        "dark": 101531,
+        "light": 101674
+      },
+      "links": [
+        {
+          "dark": "sampler/links/0-dark.svg",
+          "light": "sampler/links/0-light.svg"
+        },
+        {
+          "dark": "sampler/links/1-dark.svg",
+          "light": "sampler/links/1-light.svg"
+        },
+        {
+          "dark": "sampler/links/2-dark.svg",
+          "light": "sampler/links/2-light.svg"
+        },
+        {
+          "dark": "sampler/links/3-dark.svg",
+          "light": "sampler/links/3-light.svg"
+        },
+        {
+          "dark": "sampler/links/4-dark.svg",
+          "light": "sampler/links/4-light.svg"
         }
       ]
     },
