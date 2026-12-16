@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "216a55909a48",
+  "version": "85669b927f55",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -414,41 +414,6 @@
         {
           "dark": "sampler/links/4-dark.svg",
           "light": "sampler/links/4-light.svg"
-        }
-      ]
-    },
-    {
-      "design": "skyline",
-      "title": "Skyline",
-      "dark": "skyline/dark.svg",
-      "light": "skyline/light.svg",
-      "width": 850,
-      "height": 495,
-      "fluid": false,
-      "bytes": {
-        "dark": 755231,
-        "light": 772873
-      },
-      "links": [
-        {
-          "dark": "skyline/links/0-dark.svg",
-          "light": "skyline/links/0-light.svg"
-        },
-        {
-          "dark": "skyline/links/1-dark.svg",
-          "light": "skyline/links/1-light.svg"
-        },
-        {
-          "dark": "skyline/links/2-dark.svg",
-          "light": "skyline/links/2-light.svg"
-        },
-        {
-          "dark": "skyline/links/3-dark.svg",
-          "light": "skyline/links/3-light.svg"
-        },
-        {
-          "dark": "skyline/links/4-dark.svg",
-          "light": "skyline/links/4-light.svg"
         }
       ]
     },
