@@ -1,6 +1,6 @@
 {
   "generator": "nameplate",
-  "version": "9720e6432d20",
+  "version": "216a55909a48",
   "name": "Federico Brancasi",
   "role": "Research engineer at Microsoft, working on *AI in VS Code*.",
   "before": "Before that, ML research at CERN and ETH Zürich.",
@@ -64,6 +64,41 @@
         {
           "dark": "asterism/links/4-dark.svg",
           "light": "asterism/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "atom-by-atom",
+      "title": "Atom by Atom",
+      "dark": "atom-by-atom/dark.svg",
+      "light": "atom-by-atom/light.svg",
+      "width": 846,
+      "height": 452,
+      "fluid": false,
+      "bytes": {
+        "dark": 196001,
+        "light": 187307
+      },
+      "links": [
+        {
+          "dark": "atom-by-atom/links/0-dark.svg",
+          "light": "atom-by-atom/links/0-light.svg"
+        },
+        {
+          "dark": "atom-by-atom/links/1-dark.svg",
+          "light": "atom-by-atom/links/1-light.svg"
+        },
+        {
+          "dark": "atom-by-atom/links/2-dark.svg",
+          "light": "atom-by-atom/links/2-light.svg"
+        },
+        {
+          "dark": "atom-by-atom/links/3-dark.svg",
+          "light": "atom-by-atom/links/3-light.svg"
+        },
+        {
+          "dark": "atom-by-atom/links/4-dark.svg",
+          "light": "atom-by-atom/links/4-light.svg"
         }
       ]
     },
@@ -169,6 +204,41 @@
         {
           "dark": "extruded/links/4-dark.svg",
           "light": "extruded/links/4-light.svg"
+        }
+      ]
+    },
+    {
+      "design": "first-layer",
+      "title": "First Layer",
+      "dark": "first-layer/dark.svg",
+      "light": "first-layer/light.svg",
+      "width": 846,
+      "height": 438,
+      "fluid": false,
+      "bytes": {
+        "dark": 171647,
+        "light": 171534
+      },
+      "links": [
+        {
+          "dark": "first-layer/links/0-dark.svg",
+          "light": "first-layer/links/0-light.svg"
+        },
+        {
+          "dark": "first-layer/links/1-dark.svg",
+          "light": "first-layer/links/1-light.svg"
+        },
+        {
+          "dark": "first-layer/links/2-dark.svg",
+          "light": "first-layer/links/2-light.svg"
+        },
+        {
+          "dark": "first-layer/links/3-dark.svg",
+          "light": "first-layer/links/3-light.svg"
+        },
+        {
+          "dark": "first-layer/links/4-dark.svg",
+          "light": "first-layer/links/4-light.svg"
         }
       ]
     },
